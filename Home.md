@@ -1,1 +1,3 @@
-Welcome to the Lab-1-Redes wiki!
+# Reto 
+¿Cómo permitir que Juanita Pérez y sus familiares puedan navegar por la página Web cisco.com, desde su casa, desde sus computadores personales y teléfonos celulares, utilizando una red y comunicación de datos?
+
