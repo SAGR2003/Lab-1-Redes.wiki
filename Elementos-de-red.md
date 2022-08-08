@@ -8,8 +8,8 @@ Recibe la información del proveedor de servicios de Internet a través de un ca
 Un router recibe y envía datos en redes informáticas. Los routers a veces se confunden con los concentradores de red, los módems o los switch de red. No obstante, los routers pueden combinar las funciones de estos componentes y conectarse con estos componentes para mejorar el acceso a Internet o ayudar a crear redes empresariales [4].
 
 * **Estaciones de trabajo:** <br>
-En ocasiones llamadas nodos pueden ser computadoras personales o cualquier terminal conectada a la red, cada computadora conectada a la red conserva la capacidad de funcionar de manera independiente, realizando sus propios procesos o aprovechando las aplicaciones existentes en el servidor. 
+En ocasiones llamadas nodos pueden ser computadoras personales o cualquier terminal conectada a la red, cada computadora conectada a la red conserva la capacidad de funcionar de manera independiente, realizando sus propios procesos o aprovechando las aplicaciones existentes en el servidor [5]. 
 
 * **Network Interface Card, NIC:** <br>
-Permiten que dispositivos como ordenadores y servidores de red se conecten a través de la red. Actualmente, la tarjeta NIC diseñada en un estilo incorporado, se encuentra comúnmente en la mayoría de los ordenadores y algunos servidores de red.
+Permiten que dispositivos como ordenadores y servidores de red se conecten a través de la red. Actualmente, la tarjeta NIC diseñada en un estilo incorporado, se encuentra comúnmente en la mayoría de los ordenadores y algunos servidores de red [6].
 
