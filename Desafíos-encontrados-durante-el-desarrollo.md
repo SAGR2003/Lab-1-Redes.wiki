@@ -1,1 +1,5 @@
-d
+# Desafíos: 
+
+Como tal todo el reto fue un desafío, ya que no teníamos mayor experiencia en cuanto a redes más que la clase y el contexto que esta llevaba como lo pueden ser los talleres y demás, pero haciendo una lista podemos destacar los siguientes: 
+* Familiarizarse con el programa, a pesar de ya haber realizado el primer workshop, aún era algo complejo encontrar los dispositivos y herramientas a utilizar, afortunadamente con este reto consideramos que ya tenemos una mayor experiencia y habilidad, incluyendo uso de comandos/atajos que nos permitirán facilitar las siguientes prácticas a realizar. 
+* Aplicar la teoría a la práctica, a pesar de que ya en clase se había dado los conceptos y bases necesarias para realizar este trabajo al momento de realizar la práctica, no es tan sencillo como esperábamos, más, sin embargo, creemos en que con práctica y repetición se facilitara aún más al punto en que sencillamente fluya y no necesitemos de documentos externos que nos ayuden como fue este caso. 
