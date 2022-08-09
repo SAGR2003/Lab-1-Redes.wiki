@@ -1,1 +1,3 @@
-s
+* Para concluir logramos realizar un sistema de redes que solucionara el problema de la familia Pérez, el proceso utilizado para esto fue eficaz y eficiente.
+* A pesar de que al empezar a montar el sistema se nos complicó un poco el manejo de IPs y DNS, porque era la primera vez que trabajamos con estos componentes obtuvimos unos resultados satisfactorios.
+* Gracias a aplicar nuestro marco teórico aprendido en clase y la información aprendida por el estudio independiente, conseguimos montar una red segura y óptima.
